@@ -3,7 +3,7 @@
 Multi-Subject Student Attendance Management System built with Python, Tkinter, and SQLite.
 
 ## Screenshot
-![Screenshot](screenshot2.png)
+![Screenshot](Screenshot%202026-12-01%20182544.png)
 
 ## How to Run
 1. Python install karo
